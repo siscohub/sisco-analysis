@@ -479,6 +479,21 @@
    "status": "waiting",
    "hits": [],
    "msgs": []
+  },
+  {
+   "id": "2026-12-22-am",
+   "side": "SELL",
+   "entry_lo": 3612,
+   "entry_hi": 3624,
+   "sl": 3632,
+   "tp1": 3605,
+   "tp2": 3590,
+   "tp3": 3577,
+   "from_ms": 1797923098776,
+   "valid_until": "2026-12-22T20:30:00Z",
+   "status": "waiting",
+   "hits": [],
+   "msgs": []
   }
  ]
 }
